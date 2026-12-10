@@ -1,16 +1,54 @@
 <!DOCTYPE html>
-<html lang="es">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Contacto | Mi Portfolio</title><link rel="stylesheet" href="css/styles.css"></head>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacte | El meu portafolis</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
 <body>
-<header class="site-header"><nav class="navbar container"><a class="logo" href="index.html">Mi Portfolio<span>.</span></a><ul class="menu"><li><a href="index.html#inicio">Inicio</a></li><li><a href="index.html#sobre-mi">Sobre mí</a></li><li><a href="index.html#proyectos">Proyectos</a></li><li><a href="index.html#galeria">Galería</a></li><li><a href="index.html#contacto">Contacto</a></li></ul></nav></header>
-<main><section class="section"><div class="container contact-layout"><div><p class="eyebrow">HABLEMOS</p><h1>Contacto</h1><p>Si quieres contactar conmigo para comentar un proyecto o compartir ideas, puedes utilizar este formulario.</p><p class="muted">Este formulario es demostrativo: valida los campos en el navegador, pero todavía no envía mensajes a un servidor.</p></div>
-<form class="contact-form" id="contact-form">
-<label for="nombre">Nombre y apellidos *</label><input id="nombre" name="nombre" type="text" placeholder="Tu nombre completo" minlength="3" maxlength="80" required>
-<label for="email">Correo electrónico *</label><input id="email" name="email" type="email" placeholder="nombre@ejemplo.com" required>
-<label for="asunto">Asunto *</label><input id="asunto" name="asunto" type="text" placeholder="Motivo del mensaje" minlength="3" maxlength="100" required>
-<label for="mensaje">Mensaje *</label><textarea id="mensaje" name="mensaje" rows="6" placeholder="Escribe tu mensaje..." minlength="10" maxlength="1000" required></textarea>
-<button class="button" type="submit">Enviar mensaje</button><p id="form-feedback" class="form-feedback" aria-live="polite"></p>
-</form></div></section></main>
-<footer class="site-footer"><div class="container footer-inner"><p>© 2026 Mi Portfolio Personal</p><a href="index.html">Volver al portfolio</a></div></footer>
+<header class="site-header">
+  <nav class="navbar container">
+    <a class="logo" href="index.html">El meu portafolis<span>.</span></a>
+    <ul class="menu">
+      <li><a href="index.html#inicio">Inici</a></li>
+      <li><a href="index.html#sobre-mi">Sobre mi</a></li>
+      <li><a href="index.html#proyectos">Projectes</a></li>
+      <li><a href="index.html#galeria">Galeria</a></li>
+      <li><a href="index.html#contacto">Contacte</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section class="section">
+    <div class="container contact-layout">
+      <div>
+        <p class="eyebrow">PARLEM-NE</p>
+        <h1>Contacte</h1>
+        <p>Si vols contactar amb mi per comentar un projecte o compartir idees, pots fer servir aquest formulari.</p>
+        <p class="muted">Aquest formulari és demostratiu: valida els camps al navegador, però encara no envia missatges a un servidor.</p>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <label for="nombre">Nom i cognoms *</label>
+        <input id="nombre" name="nombre" type="text" placeholder="El teu nom complet" minlength="3" maxlength="80" required>
+        <label for="email">Correu electrònic *</label>
+        <input id="email" name="email" type="email" placeholder="nom@exemple.cat" required>
+        <label for="asunto">Assumpte *</label>
+        <input id="asunto" name="asunto" type="text" placeholder="Motiu del missatge" minlength="3" maxlength="100" required>
+        <label for="mensaje">Missatge *</label>
+        <textarea id="mensaje" name="mensaje" rows="6" placeholder="Escriu el teu missatge..." minlength="10" maxlength="1000" required></textarea>
+        <button class="button" type="submit">Enviar missatge</button>
+        <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 El meu portafolis personal</p>
+    <a href="index.html">Tornar al portafolis</a>
+  </div>
+</footer>
 <script src="js/script.js" defer></script>
-</body></html>
+</body>
+</html>
